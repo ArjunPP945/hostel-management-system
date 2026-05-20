@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rooms</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Hostel Management</h1>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/students">Students</a>
+        <a href="/add_student">Add Student</a>
+    </div>
+</div>
+
+<div class="container">
+
+<div class="table-container">
+
+<h2>Room Details</h2>
+
+<table>
+
+<tr>
+<th>Room Number</th>
+<th>Capacity</th>
+<th>Occupied</th>
+</tr>
+
+{% for room in rooms %}
+
+<tr>
+<td>{{ room.room_number }}</td>
+<td>{{ room.capacity }}</td>
+<td>{{ room.occupied }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <h1>Hostel Management</h1>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/students">Students</a>
+        <a href="/rooms">Rooms</a>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>Add Student</h2>
+            <p>Register new hostel students and allocate rooms.</p>
+            <a href="/add_student">Add Student</a>
+        </div>
+
+        <div class="card">
+            <h2>View Students</h2>
+            <p>Check all registered student details.</p>
+            <a href="/students">View Students</a>
+        </div>
+
+        <div class="card">
+            <h2>Room Details</h2>
+            <p>Monitor room occupancy and availability.</p>
+            <a href="/rooms">View Rooms</a>
+        </div>
+
+        <div class="card">
+            <h2>Add Rooms</h2>
+            <p>Create sample rooms for hostel management.</p>
+            <a href="/add_rooms">Add Rooms</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
